@@ -1,0 +1,477 @@
+Here’s a clean prompt you can give to Replit:
+
+---
+
+Build the Young Minds Forum website using the existing Figma-exported design as the source of truth.
+
+Do not redesign the website. Follow the exact visual direction, layout style, fonts, colors, spacing, buttons, cards, and overall design system from the exported Figma file. The task is to structure and develop the website properly using that design, not to create a new design.
+
+Young Minds Forum is a youth innovation ecosystem helping young people in Pakistan access opportunities in AI, entrepreneurship, and emerging technology.
+
+The website should position YMF as a serious ecosystem for working professionals, freelancers, university students, startup founders, and ecosystem partners including companies, universities, government bodies, and sponsors.
+
+The overall message of the website should be:
+
+**Learn. Build. Connect. Grow.**
+
+## Main Website Goals
+
+The website should guide users toward these actions:
+
+1. Join the YMF community
+2. Explore and apply for upcoming programs
+3. Partner with YMF
+4. Book AI training or consultancy
+
+Use website forms for all conversions. Do not send users to Google Forms or external forms unless specifically required later.
+
+## Main Navigation
+
+Use this navigation:
+
+* Home
+* About
+* Programs
+* Events
+* Community
+* For Organisations
+* Partners
+* Contact
+
+Header CTA button:
+
+* Join Community
+
+## Homepage Structure
+
+### 1. Hero Section
+
+Headline:
+
+**Building Pakistan’s Next Generation of AI Builders, Professionals, and Founders**
+
+Subtext:
+
+Young Minds Forum helps students, freelancers, working professionals, and founders access opportunities in AI, entrepreneurship, and emerging technology through programs, events, community, and industry partnerships.
+
+Primary CTAs:
+
+* Join Community
+* Explore Programs
+
+Secondary CTA:
+
+* Partner With Us
+
+### 2. What is YMF?
+
+Add a short intro section:
+
+Young Minds Forum is a youth innovation ecosystem designed to bridge the gap between learning and real-world opportunities. We run hands-on programs, bootcamps, buildathons, workshops, networking events, and corporate training initiatives to help young people learn, build, and grow.
+
+### 3. What We Offer
+
+Create 4 cards:
+
+**Programs & Bootcamps**
+AI bootcamps, summer camps, workshops, and practical upskilling programs.
+
+**Events & Buildathons**
+Hackathons, buildathons, meetups, networking sessions, and summits.
+
+**Community & Opportunities**
+Membership, curated jobs, partner discounts, mentorship, and ecosystem access.
+
+**Corporate Training & Partnerships**
+AI training, innovation programs, university collaborations, and corporate enablement.
+
+### 4. Upcoming Programs
+
+Create a dynamic-looking section for upcoming programs.
+
+Show program cards with:
+
+* Program name
+* Short description
+* Date/status
+* Audience
+* Apply button
+
+Use placeholder cards for now:
+
+**AI Summer Camp**
+Hands-on AI learning for students and teens.
+
+**AI Bootcamp**
+Practical AI upskilling for students, freelancers, and professionals.
+
+**YMF Buildathon**
+A hands-on challenge where builders create real AI-powered projects.
+
+**YMF Launchpad**
+Support for early-stage founders and project teams moving from idea to execution.
+
+CTA:
+
+* View All Programs
+
+### 5. Our Impact
+
+Create an impact/statistics section.
+
+Use these placeholders for now:
+
+* Events Hosted
+* Community Members
+* Partners & Collaborators
+* Programs Delivered
+
+Use placeholder numbers that can be updated later, such as:
+
+* 20+ Events Hosted
+* 1,000+ Community Members
+* 8+ Partners & Collaborators
+* Multiple Programs Delivered
+
+Make the numbers editable from a constants/data file if possible.
+
+### 6. Partners & Collaborators
+
+Show partner logos or placeholders for:
+
+* Replit
+* Vyro
+* Based Coworking
+* ThinkYard
+* Labourites Coworking
+* Society Circle
+* Zindigi Prize
+* Arfa Karim Fellowship Program
+
+Section heading:
+
+**Trusted by Partners Across Tech, Startups, and Youth Development**
+
+Subtext:
+
+We work with technology platforms, coworking spaces, ecosystem partners, and youth development initiatives to create practical learning and growth opportunities.
+
+CTA:
+
+* Partner With YMF
+
+### 7. Membership Section
+
+Heading:
+
+**Join the YMF Community**
+
+Text:
+
+Become part of a growing network of students, professionals, freelancers, founders, and builders working at the intersection of AI, entrepreneurship, and emerging technology.
+
+Benefits:
+
+* Access to the YMF community
+* Curated jobs and opportunities
+* Discounts with partner vendors
+* Discounted access to events, workshops, and bootcamps
+* Priority access to annual summits
+
+Mention:
+
+**Membership: $20**
+
+CTA:
+
+* Apply for Membership
+
+### 8. For Organisations
+
+Heading:
+
+**AI Training & Innovation Programs for Organisations**
+
+Text:
+
+YMF helps companies, universities, and public-sector organisations build AI awareness, upskill teams, engage young talent, and design innovation programs.
+
+Services:
+
+* AI awareness sessions
+* AI tools training
+* AI bootcamps
+* Buildathon execution
+* University innovation programs
+* Youth engagement campaigns
+* Corporate training and consultancy
+
+CTA:
+
+* Book Training
+
+### 9. Final CTA
+
+Heading:
+
+**Ready to build with YMF?**
+
+Text:
+
+Whether you want to learn, join the community, attend a program, sponsor an initiative, or train your team — YMF gives you a platform to grow.
+
+Buttons:
+
+* Join Community
+* Explore Programs
+* Partner With Us
+
+## Pages to Build
+
+### Home Page
+
+Use the homepage structure above.
+
+### About Page
+
+Sections:
+
+1. Intro hero
+2. YMF story
+3. Mission
+4. Vision
+5. What problem YMF solves
+6. Team section
+7. Impact section
+8. Partners preview
+
+Story direction:
+
+YMF started to help young people in Pakistan access opportunities in AI, entrepreneurship, and emerging technology.
+
+Do not make the website founder-heavy. Show the team instead.
+
+### Programs Page
+
+Purpose: show all active and planned offerings.
+
+Sections:
+
+1. Upcoming Programs
+2. Programs for Students
+3. Programs for Professionals & Freelancers
+4. Programs for Founders
+5. Corporate / Organisation Programs
+6. Past Programs
+7. Apply CTA
+
+Each program card should include:
+
+* Name
+* Who it is for
+* What participants will learn/build
+* Status
+* Apply button
+
+For version 1, keep all programs on this page. Separate landing pages should only be created later for active paid programs.
+
+### Events Page
+
+Sections:
+
+1. Upcoming Events
+2. Past Events
+3. Event Recaps
+4. Photos / highlights section
+5. Host an Event With YMF CTA
+
+Event types to support:
+
+* workshops
+* meetups
+* bootcamps
+* buildathons
+* summits
+* networking sessions
+
+CTA:
+
+* Register for Event
+
+### Community Page
+
+Sections:
+
+1. Join the YMF Community
+2. Who can join?
+3. Membership benefits
+4. Membership fee
+5. Campus ambassadors / volunteers
+6. Apply form
+
+CTA:
+
+* Apply for Membership
+
+Membership fee:
+
+**$20**
+
+Benefits:
+
+* Access to the community
+* Curated jobs and opportunities
+* Discounts with partner vendors
+* Discounted access to events, workshops, and bootcamps
+* Priority access to annual summits
+
+### For Organisations Page
+
+Sections:
+
+1. AI training for teams
+2. University collaboration
+3. Buildathon / event execution
+4. Youth engagement programs
+5. Corporate consultancy
+6. Partner with YMF CTA
+
+CTAs:
+
+* Book Training
+* Request Proposal
+
+### Partners Page
+
+Sections:
+
+1. Current partners / collaborators
+2. Partner categories
+3. Why partner with YMF?
+4. Past collaborations
+5. Partnership form
+
+Partner categories:
+
+* Technology partners
+* Venue partners
+* Community partners
+* University partners
+* Corporate sponsors
+* Media partners
+* Ecosystem partners
+
+CTA:
+
+* Become a Partner
+
+### Contact Page
+
+Create one contact page with multiple form options or a form type dropdown.
+
+Form options:
+
+* Join Community
+* Apply for Program
+* Partner With Us
+* Book Training
+* Event Registration
+* General Contact
+
+## Website Forms
+
+Create functional frontend forms for the following:
+
+### 1. Join Community Form
+
+Fields:
+
+* Full name
+* Email
+* WhatsApp number
+* City
+* Current role
+* Student / freelancer / professional / founder / other
+* Area of interest
+* Why do you want to join YMF?
+
+### 2. Program Application Form
+
+Fields:
+
+* Program name
+* Full name
+* Email
+* WhatsApp
+* Age
+* City
+* Education / profession
+* Skill level
+* Why do you want to join this program?
+* Payment status, if paid
+
+### 3. Partner With Us Form
+
+Fields:
+
+* Name
+* Organisation
+* Email
+* Phone
+* Partnership type
+* Message
+
+### 4. Book Training Form
+
+Fields:
+
+* Name
+* Organisation
+* Email
+* Phone
+* Team size
+* Training interest
+* Preferred timeline
+* Message
+
+### 5. Event Registration Form
+
+Fields:
+
+* Event name
+* Full name
+* Email
+* WhatsApp
+* Role
+* City
+* How did you hear about us?
+
+## Technical Requirements
+
+Use clean, reusable components.
+
+Create reusable sections/components for:
+
+* Header
+* Footer
+* Hero section
+* CTA buttons
+* Program cards
+* Event cards
+* Partner logo grid
+* Impact stats
+* Forms
+* Section headings
+
+Keep all editable content in a structured data/constants file where possible, especially:
+
+* Programs
+* Events
+* Partners
+* Impact stats
+* Team members
+* Membership benefits
+
+The website should be responsive across desktop, tablet, and mobile.
+
+Use the exported Figma design as the visual source of truth. Preserve its fonts, colors, spacing, component styling, and section layout. Do not introduce a new design direction.

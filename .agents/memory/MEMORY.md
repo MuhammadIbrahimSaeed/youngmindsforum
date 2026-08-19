@@ -1,0 +1,1 @@
+- [Skip link focus behavior](skip-link-focus.md) — hash navigation alone does not reliably transfer keyboard focus to page content.
